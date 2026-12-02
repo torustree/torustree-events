@@ -1,42 +1,42 @@
 {
- "generated": "2026-12-01T14:57:18.061186Z",
+ "generated": "2026-12-02T12:57:00.891091Z",
  "latest_post_at": "2026-11-30T19:13:06.77+00:00",
  "note": "Aggregate Facebook group posting performance. No group names, no customer data. 'posts' counts group x session rows; a repost into the same group for the same session is one row.",
  "min_n_for_rates": 15,
  "groups": {
-  "total": 369,
-  "active": 268,
+  "total": 374,
+  "active": 273,
   "archived": 1,
   "blocked": 101,
   "by_type": {
    "community": 163,
-   "business": 52,
+   "business": 53,
    "whats_on_events": 42,
    "billboard": 64,
-   "buy_sell": 34,
+   "buy_sell": 38,
    "wellbeing": 14
   }
  },
  "all_time": {
   "posts": 863,
-  "live": 679,
-  "pending": 96,
+  "live": 681,
+  "pending": 94,
   "declined": 66,
   "other": 22,
   "booking_links": 601,
-  "live_rate": 0.787,
+  "live_rate": 0.789,
   "booking_link_rate": 0.696,
   "thin_sample": false
  },
  "last_30_days": {
-  "posts": 226,
-  "live": 199,
-  "pending": 9,
+  "posts": 225,
+  "live": 200,
+  "pending": 7,
   "declined": 5,
   "other": 13,
-  "booking_links": 169,
-  "live_rate": 0.881,
-  "booking_link_rate": 0.748,
+  "booking_links": 168,
+  "live_rate": 0.889,
+  "booking_link_rate": 0.747,
   "thin_sample": false
  },
  "by_location": {
@@ -64,35 +64,35 @@
   },
   "Fife": {
    "posts": 135,
-   "live": 110,
-   "pending": 16,
+   "live": 111,
+   "pending": 15,
    "declined": 5,
    "other": 4,
    "booking_links": 111,
-   "live_rate": 0.815,
+   "live_rate": 0.822,
    "booking_link_rate": 0.822,
    "thin_sample": false
   },
   "Stirling": {
-   "posts": 123,
-   "live": 112,
-   "pending": 3,
+   "posts": 124,
+   "live": 113,
+   "pending": 2,
    "declined": 4,
-   "other": 4,
+   "other": 5,
    "booking_links": 110,
    "live_rate": 0.911,
-   "booking_link_rate": 0.894,
+   "booking_link_rate": 0.887,
    "thin_sample": false
   },
   "Falkirk": {
-   "posts": 55,
+   "posts": 54,
    "live": 45,
    "pending": 4,
    "declined": 3,
-   "other": 3,
+   "other": 2,
    "booking_links": 41,
-   "live_rate": 0.818,
-   "booking_link_rate": 0.745,
+   "live_rate": 0.833,
+   "booking_link_rate": 0.759,
    "thin_sample": false
   },
   "Central Scotland": {
@@ -539,12 +539,12 @@
  "by_profile": {
   "Mark Scott": {
    "posts": 668,
-   "live": 526,
-   "pending": 73,
+   "live": 528,
+   "pending": 71,
    "declined": 51,
    "other": 18,
    "booking_links": 468,
-   "live_rate": 0.787,
+   "live_rate": 0.79,
    "booking_link_rate": 0.701,
    "thin_sample": false
   },
@@ -563,12 +563,12 @@
  "by_template": {
   "(not recorded)": {
    "posts": 755,
-   "live": 598,
-   "pending": 81,
+   "live": 600,
+   "pending": 79,
    "declined": 60,
    "other": 16,
    "booking_links": 521,
-   "live_rate": 0.792,
+   "live_rate": 0.795,
    "booking_link_rate": 0.69,
    "thin_sample": false
   },
@@ -845,12 +845,12 @@
   },
   "ev-swper-20261212143000": {
    "posts": 30,
-   "live": 22,
-   "pending": 2,
+   "live": 23,
+   "pending": 1,
    "declined": 1,
    "other": 5,
    "booking_links": 23,
-   "live_rate": 0.733,
+   "live_rate": 0.767,
    "booking_link_rate": 0.767,
    "thin_sample": false
   },
@@ -1010,12 +1010,12 @@
   },
   "ev-sqgrm-20261212103000": {
    "posts": 16,
-   "live": 11,
-   "pending": 1,
+   "live": 12,
+   "pending": 0,
    "declined": 0,
    "other": 4,
    "booking_links": 11,
-   "live_rate": 0.688,
+   "live_rate": 0.75,
    "booking_link_rate": 0.688,
    "thin_sample": false
   },
@@ -1174,12 +1174,12 @@
   "session:ev-swper-20261212143000": {
    "orientation": "unknown",
    "posts": 30,
-   "live": 22,
-   "pending": 2,
+   "live": 23,
+   "pending": 1,
    "declined": 1,
    "other": 5,
    "booking_links": 23,
-   "live_rate": 0.733,
+   "live_rate": 0.767,
    "booking_link_rate": 0.767,
    "thin_sample": false
   },
@@ -1390,12 +1390,12 @@
   "session:ev-sqgrm-20261212103000": {
    "orientation": "unknown",
    "posts": 16,
-   "live": 11,
-   "pending": 1,
+   "live": 12,
+   "pending": 0,
    "declined": 0,
    "other": 4,
    "booking_links": 11,
-   "live_rate": 0.688,
+   "live_rate": 0.75,
    "booking_link_rate": 0.688,
    "thin_sample": false
   },
@@ -1523,12 +1523,12 @@
  "by_orientation": {
   "unknown": {
    "posts": 863,
-   "live": 679,
-   "pending": 96,
+   "live": 681,
+   "pending": 94,
    "declined": 66,
    "other": 22,
    "booking_links": 601,
-   "live_rate": 0.787,
+   "live_rate": 0.789,
    "booking_link_rate": 0.696,
    "thin_sample": false
   }
@@ -1536,46 +1536,46 @@
  "by_group_type": {
   "community": {
    "posts": 349,
-   "live": 243,
-   "pending": 42,
+   "live": 244,
+   "pending": 41,
    "declined": 48,
    "other": 16,
    "booking_links": 215,
-   "live_rate": 0.696,
+   "live_rate": 0.699,
    "booking_link_rate": 0.616,
    "thin_sample": false
   },
   "billboard": {
    "posts": 238,
-   "live": 212,
-   "pending": 20,
+   "live": 213,
+   "pending": 19,
    "declined": 4,
    "other": 2,
    "booking_links": 187,
-   "live_rate": 0.891,
+   "live_rate": 0.895,
    "booking_link_rate": 0.786,
    "thin_sample": false
   },
   "business": {
-   "posts": 134,
+   "posts": 133,
    "live": 114,
    "pending": 16,
    "declined": 3,
-   "other": 1,
+   "other": 0,
    "booking_links": 102,
-   "live_rate": 0.851,
-   "booking_link_rate": 0.761,
+   "live_rate": 0.857,
+   "booking_link_rate": 0.767,
    "thin_sample": false
   },
   "whats_on_events": {
-   "posts": 75,
+   "posts": 76,
    "live": 50,
    "pending": 13,
    "declined": 9,
-   "other": 3,
+   "other": 4,
    "booking_links": 44,
-   "live_rate": 0.667,
-   "booking_link_rate": 0.587,
+   "live_rate": 0.658,
+   "booking_link_rate": 0.579,
    "thin_sample": false
   },
   "buy_sell": {
@@ -1725,12 +1725,12 @@
   {
    "week_starting": "2026-11-16",
    "posts": 63,
-   "live": 57,
-   "pending": 2,
+   "live": 59,
+   "pending": 0,
    "declined": 0,
    "other": 4,
    "booking_links": 55,
-   "live_rate": 0.905,
+   "live_rate": 0.937,
    "booking_link_rate": 0.873,
    "thin_sample": false
   },
