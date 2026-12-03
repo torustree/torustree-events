@@ -181,6 +181,76 @@ function handleEmailSubmit(e) {
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
+</script><!-- HUB TRACKING (added 2 Dec 2026, v2): pushes hub_* events to the dataLayer for Tag Manager. No content change. --><script>
+(function(){
+  function send(name, params){
+    try{
+      window.dataLayer = window.dataLayer || [];
+      var o = {event: name};
+      var p = params || {};
+      for (var k in p){ o[k] = p[k]; }
+      window.dataLayer.push(o);
+    }catch(e){}
+  }
+
+  /* 1. Audio: start, 50%, complete */
+  var audio = document.querySelector('#grounding audio');
+  if (audio){
+    var s = false, h = false, e = false;
+    audio.addEventListener('play', function(){ if (!s){ s = true; send('hub_audio_start'); } });
+    audio.addEventListener('timeupdate', function(){
+      if (!h && audio.duration > 0 && audio.currentTime / audio.duration >= 0.5){ h = true; send('hub_audio_50pct'); }
+    });
+    audio.addEventListener('ended', function(){ if (!e){ e = true; send('hub_audio_complete'); } });
+  }
+
+  /* 2. Sections reached (once per section per visit) */
+  var names = {
+    '6 minute grounding audio':'audio',
+    'leave a google review':'review',
+    'for the next day or two':'aftercare',
+    'keep the breath going':'app',
+    'your next journey':'next_journey',
+    'join the community':'community',
+    'know someone who needs this?':'refer',
+    '7 days of guided support':'seven_days',
+    'your journey with us':'tiers',
+    'interested in becoming a facilitator?':'facilitator',
+    'get your aftercare notes by email':'email_form'
+  };
+  if ('IntersectionObserver' in window){
+    var seen = {};
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){
+          var k = en.target.getAttribute('data-hubkey');
+          if (k && !seen[k]){ seen[k] = true; send('hub_seen_' + k); io.unobserve(en.target); }
+        }
+      });
+    }, {threshold: 0.25});
+    var secs = document.querySelectorAll('.section');
+    for (var i = 0; i < secs.length; i++){
+      var h2 = secs[i].querySelector('h2');
+      var key = h2 ? names[(h2.textContent || '').trim().toLowerCase()] : null;
+      if (key){ secs[i].setAttribute('data-hubkey', key); io.observe(secs[i]); }
+    }
+  }
+
+  /* 3. Clicks: review button, and links to other pages on this site */
+  var dest = {'/intro':'intro', '/12-journeys':'12_journeys', '/which-session':'session_finder', '/breaking-the-family-pattern':'immersion'};
+  document.addEventListener('click', function(ev){
+    var a = (ev.target && ev.target.closest) ? ev.target.closest('a') : null;
+    if (!a || !a.href) return;
+    try{
+      if (a.href.indexOf('g.page/r/') > -1){ send('hub_review_click'); return; }
+      var u = new URL(a.href, location.href);
+      if (u.hostname.replace(/^www\./, '') !== 'torustree.com') return;
+      var p = u.pathname.replace(/\/$/, '');
+      if (!p || p === location.pathname.replace(/\/$/, '')) return;
+      send('hub_click_' + (dest[p] || 'other_page'), {destination: u.pathname});
+    }catch(err){}
+  }, true);
+})();
 </script></div>
 </div></div></div></div></div></div></div></div></div><div style="clear:both;"></div>
 <div role="contentinfo" class="theme-footer-area zpdark-section zpdark-section-bg theme-pages-full-stretch "></div>
