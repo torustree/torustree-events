@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:56:56.764794Z",
+ "updated": "2026-12-03T15:39:35.774668Z",
  "events": [
   {
    "id": "ev-seq8x-20261205140000",
@@ -237,6 +237,18 @@
     "edinburgh"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-s3jyr-20270130141500"
+  },
+  {
+   "id": "ev-sz2dn-20270131144500",
+   "title": "SIGNATURE | Letting Go & Moving On | GLASGOW",
+   "start": "2027-01-31T14:45:00.000+00:00",
+   "end": "2027-01-31T17:15:00.000+00:00",
+   "venue": "St John's-Renfield Church (Large Hall)",
+   "tags": [
+    "signature",
+    "glasgow"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sz2dn-20270131144500"
   },
   {
    "id": "ev-smzg1-20270301183000",
