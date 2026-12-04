@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-03T15:39:38.635168Z",
+ "generated": "2026-12-04T08:51:04.962738Z",
  "latest_post_at": "2026-12-03T12:32:20.795+00:00",
  "note": "Aggregate Facebook group posting performance. No group names, no customer data. 'posts' counts group x session rows; a repost into the same group for the same session is one row.",
  "min_n_for_rates": 15,
  "groups": {
-  "total": 391,
-  "active": 290,
+  "total": 394,
+  "active": 293,
   "archived": 1,
   "blocked": 101,
   "by_type": {
-   "community": 169,
+   "community": 171,
    "business": 55,
-   "whats_on_events": 46,
+   "whats_on_events": 47,
    "billboard": 66,
    "buy_sell": 41,
    "wellbeing": 14
