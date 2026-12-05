@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:42:53.178755Z",
+ "updated": "2026-12-05T23:47:05.229867Z",
  "events": [
   {
    "id": "ev-seq8x-20261205140000",
@@ -103,6 +103,19 @@
     "kingussie"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sdcha-20261218183000"
+  },
+  {
+   "id": "ev-s37ni-20270109140000",
+   "title": "SIGNATURE | Letting Go & Moving On | MONIFIETH",
+   "start": "2027-01-09T14:00:00.000+00:00",
+   "end": "2027-01-09T16:30:00.000+00:00",
+   "venue": "MAC Monifieth Activity Centre",
+   "tags": [
+    "signature",
+    "dundee",
+    "tayside"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-s37ni-20270109140000"
   },
   {
    "id": "ev-s7my2-20270110093000",
