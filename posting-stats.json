@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T23:47:08.718265Z",
+ "generated": "2026-12-06T05:38:12.261369Z",
  "latest_post_at": "2026-12-05T13:42:27.875+00:00",
  "note": "Aggregate Facebook group posting performance. No group names, no customer data. 'posts' counts group x session rows; a repost into the same group for the same session is one row.",
  "min_n_for_rates": 15,
