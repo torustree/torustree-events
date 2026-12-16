@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:07:50.443598Z",
+ "updated": "2026-12-16T16:11:54.008036Z",
  "events": [
   {
    "id": "ev-sdcha-20261218183000",
@@ -172,6 +172,78 @@
     "glasgow"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sz2dn-20270131144500"
+  },
+  {
+   "id": "ev-s3j7k-20270207093000",
+   "title": "SIGNATURE | From Dark to Light | CUPAR",
+   "start": "2027-02-07T09:30:00.000+00:00",
+   "end": "2027-02-07T12:00:00.000+00:00",
+   "venue": "Corn Exchange",
+   "tags": [
+    "signature",
+    "cupar"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-s3j7k-20270207093000"
+  },
+  {
+   "id": "ev-srnst-20270207140000",
+   "title": "SIGNATURE | From Dark to Light | DUNDEE",
+   "start": "2027-02-07T14:00:00.000+00:00",
+   "end": "2027-02-07T16:30:00.000+00:00",
+   "venue": "Fairfield Community Sports Hub",
+   "tags": [
+    "signature",
+    "dundee"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-srnst-20270207140000"
+  },
+  {
+   "id": "ev-swcfc-20270213100000",
+   "title": "SIGNATURE | From Dark to Light | FALKIRK",
+   "start": "2027-02-13T10:00:00.000+00:00",
+   "end": "2027-02-13T12:30:00.000+00:00",
+   "venue": "Bo'ness Town Hall",
+   "tags": [
+    "signature",
+    "falkirk"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-swcfc-20270213100000"
+  },
+  {
+   "id": "ev-sirva-20270213150000",
+   "title": "SIGNATURE | From Dark to Light | DUNFERMLINE",
+   "start": "2027-02-13T15:00:00.000+00:00",
+   "end": "2027-02-13T17:30:00.000+00:00",
+   "venue": "Trench Boxing & Fitness",
+   "tags": [
+    "signature",
+    "dunfermline"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sirva-20270213150000"
+  },
+  {
+   "id": "ev-sc2rh-20270220100000",
+   "title": "SIGNATURE | From Dark to Light | STIRLING",
+   "start": "2027-02-20T10:00:00.000+00:00",
+   "end": "2027-02-20T12:30:00.000+00:00",
+   "venue": "Logie Kirk Hall",
+   "tags": [
+    "signature",
+    "stirling"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sc2rh-20270220100000"
+  },
+  {
+   "id": "ev-sfnti-20270220150000",
+   "title": "SIGNATURE | From Dark to Light | PERTH",
+   "start": "2027-02-20T15:00:00.000+00:00",
+   "end": "2027-02-20T17:30:00.000+00:00",
+   "venue": "Perth Yoga Studio - Old Academy Building",
+   "tags": [
+    "perth",
+    "signature"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sfnti-20270220150000"
   },
   {
    "id": "ev-smzg1-20270301183000",
