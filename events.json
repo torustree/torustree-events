@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:16:05.149912Z",
+ "updated": "2026-12-17T16:46:30.060998Z",
  "events": [
   {
    "id": "ev-sdcha-20261218183000",
@@ -257,6 +257,19 @@
     "signature"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sfnti-20270220150000"
+  },
+  {
+   "id": "ev-s6x87-20270227140000",
+   "title": "SIGNATURE | From Dark to Light | MONIFIETH",
+   "start": "2027-02-27T14:00:00.000+00:00",
+   "end": "2027-02-27T16:30:00.000+00:00",
+   "venue": "MAC Monifieth Activity Centre",
+   "tags": [
+    "signature",
+    "dundee",
+    "tayside"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-s6x87-20270227140000"
   },
   {
    "id": "ev-smzg1-20270301183000",
