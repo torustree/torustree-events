@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T15:59:44.088837Z",
+ "generated": "2026-12-19T19:42:36.905542Z",
  "latest_post_at": "2026-12-17T13:02:33.551+00:00",
  "note": "Aggregate Facebook group posting performance. No group names, no customer data. 'posts' counts group x session rows; a repost into the same group for the same session is one row.",
  "min_n_for_rates": 15,
@@ -29,14 +29,14 @@
   "thin_sample": false
  },
  "last_30_days": {
-  "posts": 55,
-  "live": 42,
+  "posts": 53,
+  "live": 40,
   "pending": 0,
   "declined": 0,
   "other": 13,
-  "booking_links": 35,
-  "live_rate": 0.764,
-  "booking_link_rate": 0.636,
+  "booking_links": 33,
+  "live_rate": 0.755,
+  "booking_link_rate": 0.623,
   "thin_sample": false
  },
  "by_location": {
