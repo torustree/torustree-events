@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-19T11:26:38.692477Z",
+ "updated": "2026-12-19T15:59:40.923752Z",
  "events": [
+  {
+   "id": "ev-sbp13-20261229190000",
+   "title": "ONLINE | Coming Home | ZOOM",
+   "start": "2026-12-29T19:00:00.000+00:00",
+   "end": "2026-12-29T20:30:00.000+00:00",
+   "venue": "Zoom - Online",
+   "tags": [],
+   "url": "https://bookwhen.com/torustree/e/ev-sbp13-20261229190000"
+  },
   {
    "id": "ev-s37ni-20270109140000",
    "title": "SIGNATURE | Letting Go & Moving On | MONIFIETH",
@@ -258,32 +267,6 @@
     "tayside"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-s6x87-20270227140000"
-  },
-  {
-   "id": "ev-smzg1-20270301183000",
-   "title": "COURSE | The Power Path: Rise into Freedom | DUNKELD",
-   "start": "2027-03-01T18:30:00.000+00:00",
-   "end": "2027-03-01T21:00:00.000+00:00",
-   "venue": "Torus Tree Ltd",
-   "tags": [
-    "course",
-    "dunkeld",
-    "perth"
-   ],
-   "url": "https://bookwhen.com/torustree/e/ev-smzg1-20270301183000"
-  },
-  {
-   "id": "ev-s56zh-20270302183000",
-   "title": "COURSE | The Reset Path: Return to Self | DUNKELD",
-   "start": "2027-03-02T18:30:00.000+00:00",
-   "end": "2027-03-02T21:00:00.000+00:00",
-   "venue": "Torus Tree Ltd",
-   "tags": [
-    "course",
-    "dunkeld",
-    "perth"
-   ],
-   "url": "https://bookwhen.com/torustree/e/ev-s56zh-20270302183000"
   }
  ]
 }
