@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T17:31:15.325186Z",
+ "generated": "2026-12-21T23:59:43.702275Z",
  "latest_post_at": "2026-12-17T13:02:33.551+00:00",
  "note": "Aggregate Facebook group posting performance. No group names, no customer data. 'posts' counts group x session rows; a repost into the same group for the same session is one row.",
  "min_n_for_rates": 15,
  "groups": {
   "total": 593,
-  "active": 473,
+  "active": 472,
   "archived": 10,
-  "blocked": 111,
+  "blocked": 112,
   "by_type": {
    "business": 86,
    "community": 264,
