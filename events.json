@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:38:51.155139Z",
+ "updated": "2026-12-21T17:31:12.811864Z",
  "events": [
   {
    "id": "ev-sbp13-20261229190000",
@@ -7,7 +7,9 @@
    "start": "2026-12-29T19:00:00.000+00:00",
    "end": "2026-12-29T20:30:00.000+00:00",
    "venue": "Zoom - Online",
-   "tags": [],
+   "tags": [
+    "online"
+   ],
    "url": "https://bookwhen.com/torustree/e/ev-sbp13-20261229190000"
   },
   {
@@ -111,6 +113,18 @@
    "url": "https://bookwhen.com/torustree/e/ev-sg51q-20270116150000"
   },
   {
+   "id": "ev-szexo-20270121183000",
+   "title": "SIGNATURE | Letting Go & Moving On | KINGUSSIE",
+   "start": "2027-01-21T18:30:00.000+00:00",
+   "end": "2027-01-21T21:00:00.000+00:00",
+   "venue": "Talla nan Ros (Main Hall)",
+   "tags": [
+    "signature",
+    "kingussie"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-szexo-20270121183000"
+  },
+  {
    "id": "ev-sy5fl-20270123093000",
    "title": "SIGNATURE | Letting Go & Moving On | ABERFELDY",
    "start": "2027-01-23T09:30:00.000+00:00",
@@ -145,6 +159,18 @@
     "stirling"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-stms2-20270124103000"
+  },
+  {
+   "id": "ev-srk98-20270127183000",
+   "title": "SIGNATURE | Letting Go & Moving On | ABERDEEN",
+   "start": "2027-01-27T18:30:00.000+00:00",
+   "end": "2027-01-27T21:00:00.000+00:00",
+   "venue": "Fountainhall Church at the Cross (Main Hall)",
+   "tags": [
+    "signature",
+    "aberdeen"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-srk98-20270127183000"
   },
   {
    "id": "ev-s3jyr-20270130111500",
