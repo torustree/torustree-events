@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:58:41.625631Z",
+ "updated": "2026-12-23T14:43:52.696117Z",
  "events": [
   {
    "id": "ev-sbp13-20261229190000",
@@ -76,6 +76,17 @@
    "url": "https://bookwhen.com/torustree/e/ev-s3wz5-20270112183000"
   },
   {
+   "id": "ev-sfphj-20270113123000",
+   "title": "ONLINE | The Wednesday Exhale | ZOOM",
+   "start": "2027-01-13T12:30:00.000+00:00",
+   "end": "2027-01-13T13:30:00.000+00:00",
+   "venue": "Zoom - Online",
+   "tags": [
+    "online"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270113123000"
+  },
+  {
    "id": "ev-s3iy1-20270115183000",
    "title": "SIGNATURE | Letting Go & Moving On | FORFAR",
    "start": "2027-01-15T18:30:00.000+00:00",
@@ -111,6 +122,17 @@
     "dunfermline"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sg51q-20270116150000"
+  },
+  {
+   "id": "ev-sfphj-20270120123000",
+   "title": "ONLINE | The Wednesday Exhale | ZOOM",
+   "start": "2027-01-20T12:30:00.000+00:00",
+   "end": "2027-01-20T13:30:00.000+00:00",
+   "venue": "Zoom - Online",
+   "tags": [
+    "online"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270120123000"
   },
   {
    "id": "ev-szexo-20270121183000",
@@ -161,6 +183,17 @@
    "url": "https://bookwhen.com/torustree/e/ev-stms2-20270124103000"
   },
   {
+   "id": "ev-sfphj-20270127123000",
+   "title": "ONLINE | The Wednesday Exhale | ZOOM",
+   "start": "2027-01-27T12:30:00.000+00:00",
+   "end": "2027-01-27T13:30:00.000+00:00",
+   "venue": "Zoom - Online",
+   "tags": [
+    "online"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270127123000"
+  },
+  {
    "id": "ev-srk98-20270127183000",
    "title": "SIGNATURE | Letting Go & Moving On | ABERDEEN",
    "start": "2027-01-27T18:30:00.000+00:00",
@@ -197,6 +230,17 @@
    "url": "https://bookwhen.com/torustree/e/ev-sz2dn-20270131144500"
   },
   {
+   "id": "ev-sfphj-20270203123000",
+   "title": "ONLINE | The Wednesday Exhale | ZOOM",
+   "start": "2027-02-03T12:30:00.000+00:00",
+   "end": "2027-02-03T13:30:00.000+00:00",
+   "venue": "Zoom - Online",
+   "tags": [
+    "online"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270203123000"
+  },
+  {
    "id": "ev-s3j7k-20270207093000",
    "title": "SIGNATURE | From Dark to Light | CUPAR",
    "start": "2027-02-07T09:30:00.000+00:00",
@@ -219,6 +263,17 @@
     "dundee"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-srnst-20270207140000"
+  },
+  {
+   "id": "ev-sfphj-20270210123000",
+   "title": "ONLINE | The Wednesday Exhale | ZOOM",
+   "start": "2027-02-10T12:30:00.000+00:00",
+   "end": "2027-02-10T13:30:00.000+00:00",
+   "venue": "Zoom - Online",
+   "tags": [
+    "online"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270210123000"
   },
   {
    "id": "ev-s45ds-20270212183000",
@@ -258,6 +313,17 @@
    "url": "https://bookwhen.com/torustree/e/ev-sirva-20270213150000"
   },
   {
+   "id": "ev-sfphj-20270217123000",
+   "title": "ONLINE | The Wednesday Exhale | ZOOM",
+   "start": "2027-02-17T12:30:00.000+00:00",
+   "end": "2027-02-17T13:30:00.000+00:00",
+   "venue": "Zoom - Online",
+   "tags": [
+    "online"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270217123000"
+  },
+  {
    "id": "ev-sc2rh-20270220100000",
    "title": "SIGNATURE | From Dark to Light | STIRLING",
    "start": "2027-02-20T10:00:00.000+00:00",
@@ -280,6 +346,17 @@
     "signature"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sfnti-20270220150000"
+  },
+  {
+   "id": "ev-sfphj-20270224123000",
+   "title": "ONLINE | The Wednesday Exhale | ZOOM",
+   "start": "2027-02-24T12:30:00.000+00:00",
+   "end": "2027-02-24T13:30:00.000+00:00",
+   "venue": "Zoom - Online",
+   "tags": [
+    "online"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270224123000"
   },
   {
    "id": "ev-s6x87-20270227140000",
