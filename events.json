@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:10:18.612602Z",
+ "updated": "2026-12-27T16:27:25.135136Z",
  "events": [
   {
    "id": "ev-sbp13-20261229190000",
@@ -8,7 +8,8 @@
    "end": "2026-12-29T20:30:00.000+00:00",
    "venue": "Zoom - Online",
    "tags": [
-    "online"
+    "online",
+    "intros"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sbp13-20261229190000"
   },
@@ -82,7 +83,8 @@
    "end": "2027-01-13T13:30:00.000+00:00",
    "venue": "Zoom - Online",
    "tags": [
-    "online"
+    "online",
+    "intros"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270113123000"
   },
@@ -130,7 +132,8 @@
    "end": "2027-01-20T13:30:00.000+00:00",
    "venue": "Zoom - Online",
    "tags": [
-    "online"
+    "online",
+    "intros"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270120123000"
   },
@@ -189,7 +192,8 @@
    "end": "2027-01-27T13:30:00.000+00:00",
    "venue": "Zoom - Online",
    "tags": [
-    "online"
+    "online",
+    "intros"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270127123000"
   },
@@ -236,7 +240,8 @@
    "end": "2027-02-03T13:30:00.000+00:00",
    "venue": "Zoom - Online",
    "tags": [
-    "online"
+    "online",
+    "intros"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270203123000"
   },
@@ -271,7 +276,8 @@
    "end": "2027-02-10T13:30:00.000+00:00",
    "venue": "Zoom - Online",
    "tags": [
-    "online"
+    "online",
+    "intros"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270210123000"
   },
@@ -319,7 +325,8 @@
    "end": "2027-02-17T13:30:00.000+00:00",
    "venue": "Zoom - Online",
    "tags": [
-    "online"
+    "online",
+    "intros"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270217123000"
   },
@@ -354,7 +361,8 @@
    "end": "2027-02-24T13:30:00.000+00:00",
    "venue": "Zoom - Online",
    "tags": [
-    "online"
+    "online",
+    "intros"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-sfphj-20270224123000"
   },
