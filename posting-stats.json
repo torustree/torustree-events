@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T17:41:01.209741Z",
+ "generated": "2026-12-29T23:01:25.081856Z",
  "latest_post_at": "2026-12-17T13:02:33.551+00:00",
  "note": "Aggregate Facebook group posting performance. No group names, no customer data. 'posts' counts group x session rows; a repost into the same group for the same session is one row.",
  "min_n_for_rates": 15,
@@ -29,15 +29,15 @@
   "thin_sample": false
  },
  "last_30_days": {
-  "posts": 15,
-  "live": 15,
+  "posts": 14,
+  "live": 14,
   "pending": 0,
   "declined": 0,
   "other": 0,
-  "booking_links": 11,
+  "booking_links": 10,
   "live_rate": 1.0,
-  "booking_link_rate": 0.733,
-  "thin_sample": false
+  "booking_link_rate": 0.714,
+  "thin_sample": true
  },
  "by_location": {
   "Perth": {
