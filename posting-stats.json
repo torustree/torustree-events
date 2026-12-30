@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:30:42.274710Z",
+ "generated": "2026-12-30T23:27:18.112796Z",
  "latest_post_at": "2026-12-17T13:02:33.551+00:00",
  "note": "Aggregate Facebook group posting performance. No group names, no customer data. 'posts' counts group x session rows; a repost into the same group for the same session is one row.",
  "min_n_for_rates": 15,
@@ -18,25 +18,25 @@
   }
  },
  "all_time": {
-  "posts": 861,
-  "live": 680,
+  "posts": 862,
+  "live": 681,
   "pending": 74,
   "declined": 66,
   "other": 41,
   "booking_links": 598,
   "live_rate": 0.79,
-  "booking_link_rate": 0.695,
+  "booking_link_rate": 0.694,
   "thin_sample": false
  },
  "last_30_days": {
-  "posts": 14,
-  "live": 14,
+  "posts": 13,
+  "live": 13,
   "pending": 0,
   "declined": 0,
   "other": 0,
-  "booking_links": 10,
+  "booking_links": 8,
   "live_rate": 1.0,
-  "booking_link_rate": 0.714,
+  "booking_link_rate": 0.615,
   "thin_sample": true
  },
  "by_location": {
@@ -63,14 +63,14 @@
    "thin_sample": false
   },
   "Fife": {
-   "posts": 128,
-   "live": 105,
+   "posts": 129,
+   "live": 106,
    "pending": 12,
    "declined": 5,
    "other": 6,
    "booking_links": 106,
-   "live_rate": 0.82,
-   "booking_link_rate": 0.828,
+   "live_rate": 0.822,
+   "booking_link_rate": 0.822,
    "thin_sample": false
   },
   "Stirling": {
@@ -549,27 +549,27 @@
    "thin_sample": false
   },
   "Torus Tree": {
-   "posts": 192,
-   "live": 151,
+   "posts": 193,
+   "live": 152,
    "pending": 21,
    "declined": 15,
    "other": 5,
    "booking_links": 129,
-   "live_rate": 0.786,
-   "booking_link_rate": 0.672,
+   "live_rate": 0.788,
+   "booking_link_rate": 0.668,
    "thin_sample": false
   }
  },
  "by_template": {
   "(not recorded)": {
-   "posts": 753,
-   "live": 598,
+   "posts": 754,
+   "live": 599,
    "pending": 63,
    "declined": 60,
    "other": 32,
    "booking_links": 517,
    "live_rate": 0.794,
-   "booking_link_rate": 0.687,
+   "booking_link_rate": 0.686,
    "thin_sample": false
   },
   "Calm the Fire Within \u2014 Dunfermline \u2014 5 Sept": {
@@ -729,7 +729,7 @@
  },
  "template_coverage": {
   "posts_with_template": 108,
-  "posts": 861,
+  "posts": 862,
   "share": 0.125
  },
  "by_session": {
@@ -899,14 +899,14 @@
    "thin_sample": false
   },
   "ev-swper-20261212143000": {
-   "posts": 24,
-   "live": 18,
+   "posts": 25,
+   "live": 19,
    "pending": 0,
    "declined": 1,
    "other": 5,
    "booking_links": 18,
-   "live_rate": 0.75,
-   "booking_link_rate": 0.75,
+   "live_rate": 0.76,
+   "booking_link_rate": 0.72,
    "thin_sample": false
   },
   "ev-spsfw-20260912103000": {
@@ -1266,14 +1266,14 @@
   },
   "session:ev-swper-20261212143000": {
    "orientation": "unknown",
-   "posts": 24,
-   "live": 18,
+   "posts": 25,
+   "live": 19,
    "pending": 0,
    "declined": 1,
    "other": 5,
    "booking_links": 18,
-   "live_rate": 0.75,
-   "booking_link_rate": 0.75,
+   "live_rate": 0.76,
+   "booking_link_rate": 0.72,
    "thin_sample": false
   },
   "session:ev-spsfw-20260912103000": {
@@ -1591,14 +1591,14 @@
  },
  "by_orientation": {
   "unknown": {
-   "posts": 861,
-   "live": 680,
+   "posts": 862,
+   "live": 681,
    "pending": 74,
    "declined": 66,
    "other": 41,
    "booking_links": 598,
    "live_rate": 0.79,
-   "booking_link_rate": 0.695,
+   "booking_link_rate": 0.694,
    "thin_sample": false
   }
  },
@@ -1637,14 +1637,14 @@
    "thin_sample": false
   },
   "whats_on_events": {
-   "posts": 72,
-   "live": 47,
+   "posts": 73,
+   "live": 48,
    "pending": 11,
    "declined": 9,
    "other": 5,
    "booking_links": 41,
-   "live_rate": 0.653,
-   "booking_link_rate": 0.569,
+   "live_rate": 0.658,
+   "booking_link_rate": 0.562,
    "thin_sample": false
   },
   "buy_sell": {
@@ -1793,14 +1793,14 @@
   },
   {
    "week_starting": "2026-12-07",
-   "posts": 11,
-   "live": 11,
+   "posts": 12,
+   "live": 12,
    "pending": 0,
    "declined": 0,
    "other": 0,
    "booking_links": 8,
    "live_rate": 1.0,
-   "booking_link_rate": 0.727,
+   "booking_link_rate": 0.667,
    "thin_sample": true
   },
   {
