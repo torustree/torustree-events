@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:59:46.757202Z",
+ "updated": "2027-01-01T18:04:30.182200Z",
  "events": [
   {
    "id": "ev-s37ni-20270109140000",
@@ -366,6 +366,104 @@
     "tayside"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-s6x87-20270227140000"
+  },
+  {
+   "id": "ev-sxqfl-20270307093000",
+   "title": "SIGNATURE | Rise of the Phoenix | CUPAR",
+   "start": "2027-03-07T09:30:00.000+00:00",
+   "end": "2027-03-07T12:00:00.000+00:00",
+   "venue": "Corn Exchange",
+   "tags": [
+    "signature",
+    "cupar"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sxqfl-20270307093000"
+  },
+  {
+   "id": "ev-s9vry-20270307140000",
+   "title": "SIGNATURE | Rise of the Phoenix | DUNDEE",
+   "start": "2027-03-07T14:00:00.000+00:00",
+   "end": "2027-03-07T16:30:00.000+00:00",
+   "venue": "Fairfield Community Sports Hub",
+   "tags": [
+    "signature",
+    "dundee"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-s9vry-20270307140000"
+  },
+  {
+   "id": "ev-sd6vo-20270312183000",
+   "title": "SIGNATURE | Rise of the Phoenix | FORFAR",
+   "start": "2027-03-12T18:30:00.000+00:00",
+   "end": "2027-03-12T21:00:00.000+00:00",
+   "venue": "East & Old Parish Church",
+   "tags": [
+    "signature",
+    "FORFAR",
+    "dundee"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sd6vo-20270312183000"
+  },
+  {
+   "id": "ev-s37pz-20270313100000",
+   "title": "SIGNATURE | Rise of the Phoenix | FALKIRK",
+   "start": "2027-03-13T10:00:00.000+00:00",
+   "end": "2027-03-13T12:30:00.000+00:00",
+   "venue": "Bo'ness Town Hall",
+   "tags": [
+    "signature",
+    "falkirk"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-s37pz-20270313100000"
+  },
+  {
+   "id": "ev-syfsw-20270313150000",
+   "title": "SIGNATURE | Rise of the Phoenix | DUNFERMLINE",
+   "start": "2027-03-13T15:00:00.000+00:00",
+   "end": "2027-03-13T17:30:00.000+00:00",
+   "venue": "Trench Boxing & Fitness",
+   "tags": [
+    "signature",
+    "dunfermline"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-syfsw-20270313150000"
+  },
+  {
+   "id": "ev-sp6qv-20270320100000",
+   "title": "SIGNATURE | Rise of the Phoenix | STIRLING",
+   "start": "2027-03-20T10:00:00.000+00:00",
+   "end": "2027-03-20T12:30:00.000+00:00",
+   "venue": "Logie Kirk Hall",
+   "tags": [
+    "signature",
+    "stirling"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-sp6qv-20270320100000"
+  },
+  {
+   "id": "ev-s36om-20270320150000",
+   "title": "SIGNATURE | Rise of the Phoenix | PERTH",
+   "start": "2027-03-20T15:00:00.000+00:00",
+   "end": "2027-03-20T17:30:00.000+00:00",
+   "venue": "Perth Yoga Studio - Old Academy Building",
+   "tags": [
+    "perth",
+    "signature"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-s36om-20270320150000"
+  },
+  {
+   "id": "ev-szlea-20270321103000",
+   "title": "SIGNATURE | Rise of the Phoenix | MONIFIETH",
+   "start": "2027-03-21T10:30:00.000+00:00",
+   "end": "2027-03-21T13:00:00.000+00:00",
+   "venue": "MAC Monifieth Activity Centre",
+   "tags": [
+    "signature",
+    "dundee",
+    "tayside"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-szlea-20270321103000"
   }
  ]
 }
