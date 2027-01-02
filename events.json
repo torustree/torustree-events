@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T11:59:58.454115Z",
+ "updated": "2027-01-02T18:10:11.425016Z",
  "events": [
   {
    "id": "ev-s37ni-20270109140000",
@@ -172,6 +172,18 @@
     "stirling"
    ],
    "url": "https://bookwhen.com/torustree/e/ev-stms2-20270124103000"
+  },
+  {
+   "id": "ev-s209c-20270124133000",
+   "title": "SIGNATURE | Letting Go & Moving On | STIRLING",
+   "start": "2027-01-24T13:30:00.000+00:00",
+   "end": "2027-01-24T16:00:00.000+00:00",
+   "venue": "Logie Kirk Hall",
+   "tags": [
+    "signature",
+    "stirling"
+   ],
+   "url": "https://bookwhen.com/torustree/e/ev-s209c-20270124133000"
   },
   {
    "id": "ev-sfphj-20270127123000",
